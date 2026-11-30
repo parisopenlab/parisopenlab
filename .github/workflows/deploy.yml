@@ -103,11 +103,11 @@ jobs:
           purgecss -c purgecss.config.js
       - name: Upload preview 👀
         if: github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: JamesIves/github-pages-deploy-action@v4
         with:
-          name: site-preview
-          path: _site
-          retention-days: 7
+          folder: _site
+          branch: site-preview
+          single-commit: true
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
