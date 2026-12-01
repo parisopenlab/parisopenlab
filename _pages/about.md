@@ -16,6 +16,8 @@ latest_posts:
   enabled: false
 ---
 
+<img src="{{ '/assets/img/paris-header.png' | relative_url }}" alt="Paris Open Lab" class="img-fluid rounded mb-4" width="1600" height="534">
+
 **Paris Open Lab** is a community of neuroscientists in Paris who want to do science in the open: share tools and ideas, question the assumptions of our field, and learn from each other across labs, disciplines and career stages.
 
 ## Part of the Open Labs Network
