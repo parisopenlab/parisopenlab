@@ -7,7 +7,22 @@ nav: true
 nav_order: 2
 ---
 
-We are researchers in Paris who think neuroscience gets better when people question its assumptions, share what they know, and do it together, in the open.
+We are researchers in Paris and beyond who think neuroscience gets better when people question its assumptions, share what they know, and do it together, in the open.
+
+<style>
+  .tm-card { display: flex; gap: 1.5rem; align-items: flex-start; margin: 2rem 0; }
+  .tm-photo { position: relative; flex: 0 0 220px; border-radius: 6px; overflow: hidden; outline: none; }
+  .tm-photo img { display: block; width: 100%; height: auto; }
+  .tm-photo .tm-hint { position: absolute; top: 8px; right: 8px; background: rgba(0, 0, 0, 0.55); color: #fff; font-size: 0.75rem; padding: 2px 8px; border-radius: 999px; }
+  .tm-soundtrack { position: absolute; left: 0; right: 0; bottom: 0; padding: 6px; background: rgba(0, 0, 0, 0.6); opacity: 0; transform: translateY(100%); transition: opacity 0.25s, transform 0.25s; }
+  .tm-photo:hover .tm-soundtrack, .tm-photo:focus-within .tm-soundtrack { opacity: 1; transform: none; }
+  .tm-photo:hover .tm-hint, .tm-photo:focus-within .tm-hint { opacity: 0; }
+  .tm-soundtrack iframe { display: block; width: 100%; height: 80px; border: 0; border-radius: 12px; }
+  .tm-body h3 { margin-top: 0; }
+  .tm-meta { color: var(--global-text-color-light); margin-bottom: 0.75rem; }
+  @media (max-width: 600px) { .tm-card { flex-direction: column; } .tm-photo { flex-basis: auto; width: 100%; max-width: 320px; } }
+  @media (prefers-reduced-motion: reduce) { .tm-soundtrack { transition: none; } }
+</style>
 
 <!-- TODO (Paris Open Lab): fill in each person's role, affiliation and one line about them. Photos can go in assets/img/people/. -->
 
@@ -23,11 +38,22 @@ _Role coming soon_ · _affiliation coming soon_
 
 _A few words about Alice, coming soon._
 
-### Matilde Perrino
-
-_Role coming soon_ · _affiliation coming soon_
-
-_A few words about Matilde, coming soon._
+<div class="tm-card" id="matilde-perrino">
+  <div class="tm-photo" tabindex="0" aria-label="Matilde Perrino. Hover or tap to reveal her soundtrack.">
+    <img src="{{ '/assets/img/people/matilde-perrino.jpg' | relative_url }}" alt="Matilde Perrino at an optics setup in the lab" width="640" height="800" loading="lazy">
+    <span class="tm-hint">♪ soundtrack</span>
+    <div class="tm-soundtrack">
+      <iframe src="https://open.spotify.com/embed/track/2Ud3deeqLAG988pfW0Kwcl?utm_source=generator&theme=0" title="Matilde's soundtrack: All My Friends by LCD Soundsystem" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+  </div>
+  <div class="tm-body">
+    <h3>Matilde Perrino</h3>
+    <p class="tm-meta">Postdoc · Johannes Larsch's lab, Lausanne</p>
+    <p>I'm a postdoc in Johannes Larsch's lab in Lausanne, where I study how zebrafish perceive social groups and the neural circuits underlying social behavior, using behavioral experiments and two-photon calcium imaging.</p>
+    <p>I was coming from a background in neuroscience and philosophy when, at the beginning of my PhD, I participated in the first School of Ideas of the Nencki Open Lab and since then I have never left. In this group of original minds I found everything I was looking for in science: passion, freedom of thought, radical curiosity and a deep sense of community. At the Open Lab you can feel the power to learn anything and the freedom to challenge it at the same time.</p>
+    <p>I love sailing, connecting with people through learning, and "All My Friends" by LCD Soundsystem.</p>
+  </div>
+</div>
 
 ### Daniela Domingues
 
