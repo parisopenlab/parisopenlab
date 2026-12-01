@@ -4,6 +4,7 @@ title: "Decoding the brain: from methods to meaning"
 description: Workshop of Ideas in Neuroscience · Paris Brain Institute · 2–4 June 2025
 permalink: /projects/decoding-the-brain/
 importance: 2
+img: assets/img/workshops/decoding-the-brain-2025.jpg
 category: workshops
 related_publications: false
 ---
@@ -26,3 +27,9 @@ For three days we took this framework apart: how, when and why it should be appl
 The workshop followed the tradition of the Schools of Ideas in Neuroscience, with long, in-depth talks, discussions and interactions in an informal setting.
 
 [Workshop page on nenckiopenlab.org](https://nenckiopenlab.org/decoding/)
+
+<div class="row justify-content-sm-center">
+  <div class="col-sm-8 col-md-6">
+    {% include figure.liquid path="assets/img/workshops/decoding-the-brain-2025.jpg" alt="Poster for Decoding the brain: from methods to meaning, Paris, 2–4 June 2025" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
