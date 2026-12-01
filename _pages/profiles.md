@@ -26,11 +26,23 @@ We are researchers in Paris and beyond who think neuroscience gets better when p
 
 <!-- TODO (Paris Open Lab): fill in each person's role, affiliation and one line about them. Photos can go in assets/img/people/. -->
 
-### [Ania Chrzanowska](https://aniachrzanowska.github.io/)
-
-Coordinator · _affiliation coming soon_
-
-_A few words about Ania, coming soon._
+<div class="tm-card" id="ania-chrzanowska">
+  <div class="tm-photo" tabindex="0" aria-label="Ania Chrzanowska. Hover or tap to reveal her soundtrack.">
+    <img src="{{ '/assets/img/people/ania-chrzanowska.jpg' | relative_url }}" alt="Ania Chrzanowska smiling in front of shelves of fruit fly vials" width="640" height="800" loading="lazy">
+    <span class="tm-hint">♪ soundtrack</span>
+    <div class="tm-soundtrack">
+      <iframe src="https://open.spotify.com/embed/track/69E50pIDeFjLYy3uiYC0Zd?utm_source=generator&theme=0" title="Ania's soundtrack: Stories by Joey Dosik" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+  </div>
+  <div class="tm-body">
+    <h3><a href="https://aniachrzanowska.github.io/" target="_blank">Ania Chrzanowska</a></h3>
+    <p class="tm-meta">Coordinator · Postdoc, Paris Brain Institute</p>
+    <p>I keep coming back to one simple question: how does a brain become capable of behavior? I did my PhD in Karl Farrow's lab in Leuven, where I studied how cell types in the mouse superior colliculus drive innate defensive behaviors like freezing and escaping. Then I moved to Paris to become a drosophilist in Bassem Hassan's brain development lab. There I study the dorsal cluster neurons (LC14) and a simple visual walking behavior in fruit flies, to understand how the way a brain is built shapes what an animal can do.</p>
+    <p>My path in science wouldn't be the same without the Nencki Open Lab, which is why I started bringing its spirit to Paris with our Workshops of Ideas.</p>
+    <p>Every now and then, I swap my flies for sailing crews and lindy hop dance floors.</p>
+    <p><em>Soundtrack: "Stories" by Joey Dosik</em></p>
+  </div>
+</div>
 
 ### Alice Adiletta
 
