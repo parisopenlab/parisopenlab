@@ -4,6 +4,7 @@ title: "Back to Basics: What is a neuron?"
 description: Workshop of Ideas in Neuroscience · Paris · 3–5 June 2026
 permalink: /projects/what-is-a-neuron/
 importance: 3
+img: assets/img/workshops/what-is-a-neuron-2026.jpg
 category: workshops
 related_publications: false
 ---
@@ -14,4 +15,12 @@ We started with the most fundamental question: **what is a neuron?** What proper
 
 Like all our workshops, it was held in the spirit of the Schools of Ideas: an informal atmosphere, open exchange of perspectives, in-depth talks and plenty of time for discussion.
 
+Supported by DIM C-BRAINS and the Île-de-France Region.
+
 [Workshop page on nenckiopenlab.org](https://nenckiopenlab.org/neuron/)
+
+<div class="row justify-content-sm-center">
+  <div class="col-sm-8 col-md-6">
+    {% include figure.liquid path="assets/img/workshops/what-is-a-neuron-2026.jpg" alt="Poster for Back to Basics: What is a neuron?, Paris, 3–5 June 2026" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
