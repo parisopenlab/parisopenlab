@@ -42,11 +42,24 @@ nav_order: 2
   </div>
 </div>
 
-### Alice Adiletta
-
-_Role coming soon_ · _affiliation coming soon_
-
-_A few words about Alice, coming soon._
+<div class="tm-card" id="alice-adiletta">
+  <div class="tm-photo" tabindex="0" aria-label="Alice Adiletta. Hover or tap to reveal her soundtrack.">
+    <img src="{{ '/assets/img/people/alice-adiletta.jpg' | relative_url }}" alt="Alice Adiletta smiling and making a peace sign in the lab" width="640" height="800" loading="lazy">
+    <span class="tm-hint">♪ soundtrack</span>
+    <div class="tm-soundtrack">
+      <iframe src="https://open.spotify.com/embed/track/4sf4Lq52b2iCoAgpge7a9g?utm_source=generator&theme=0" title="Alice's soundtrack: Ça plane pour moi by Plastic Bertrand" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+  </div>
+  <div class="tm-body">
+    <h3>Alice Adiletta</h3>
+    <p class="tm-meta">Bassem Hassan's lab, Paris Brain Institute</p>
+    <p>Challenging the idea that our “personalities” are written in the stars, or in our brains.</p>
+    <p>I am currently a Drosophila-enthusiast in Bassem Hassan’s group in Paris, but formerly an avian expert with my PhD on chicks’ social behaviours (Rovereto, Italy). I (am trying to) study why some visual inputs seem intrinsically salient, combining behavioural, molecular and connectome studies.</p>
+    <p>I thrive when surrounded by people and their ideas, and I deeply resonate with the Open Lab vision of sharing science, aims and discussion. Thanks to the two sailors (Matilde and Ania) who brought me in.</p>
+    <p>You can find me around the World, very often on the back of a horse.</p>
+    <p><em>Soundtrack: "Ça plane pour moi" by Plastic Bertrand</em></p>
+  </div>
+</div>
 
 <div class="tm-card" id="matilde-perrino">
   <div class="tm-photo" tabindex="0" aria-label="Matilde Perrino. Hover or tap to reveal her soundtrack.">
@@ -79,4 +92,4 @@ _A few words about Azul, coming soon._
 
 ---
 
-Want to make some trouble with us? [Get in touch]({{ '/' | relative_url }}).
+Want to make some trouble with us? [Get in touch](mailto:anna.chrzanowska@icm-institute.org).
