@@ -6,7 +6,7 @@ inline: false
 related_posts: false
 ---
 
-Some of the Paris Open Lab troublemakers swapped the lab bench for a sailing boat and took part in the CNRS sailing regatta. Open questions, open water.
+Some of us took part in the CNRS sailing regatta.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 col-md-6">

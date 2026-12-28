@@ -1,13 +1,11 @@
 ---
 layout: page
 permalink: /troublemakers/
-title: The Troublemakers
-description: The people who keep asking awkward questions, and make Paris Open Lab happen.
+title: the troublemakers
+description: The people behind Paris Open Lab.
 nav: true
 nav_order: 2
 ---
-
-We are researchers in Paris and beyond who think neuroscience gets better when people question its assumptions, share what they know, and do it together, in the open.
 
 <style>
   .tm-card { display: flex; gap: 1.5rem; align-items: flex-start; margin: 2rem 0; }

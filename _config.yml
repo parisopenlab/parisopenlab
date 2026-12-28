@@ -9,8 +9,8 @@ last_name:
 contact_note: >
   Interested in our activities or community? Get in touch! We are always happy to welcome new people.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Paris Open Lab is a Paris node of the Open Labs Network, supporting open science,
-  scientific exchange, hands-on training, and community activities in neuroscience.
+  Paris Open Lab is a group of neuroscientists who organize workshops and small projects in Paris.
+  Part of the Open Labs Network.
 footer_text: >
   Paris Open Lab is part of the <a href="https://nenckiopenlab.org/open-labs-network/" target="_blank">Open Labs Network</a>.
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a>.
