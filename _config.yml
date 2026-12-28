@@ -9,7 +9,7 @@ last_name:
 contact_note: >
   Interested in our activities or community? Get in touch! We are always happy to welcome new people.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Paris Open Lab is a group of neuroscientists who organize workshops and small projects in Paris.
+  Paris Open Lab is a community of neuroscientists in Paris who share tools and ideas and learn from each other.
   Part of the Open Labs Network.
 footer_text: >
   Paris Open Lab is part of the <a href="https://nenckiopenlab.org/open-labs-network/" target="_blank">Open Labs Network</a>.
