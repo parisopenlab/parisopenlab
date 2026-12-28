@@ -52,7 +52,7 @@ nav_order: 2
   </div>
   <div class="tm-body">
     <h3>Alice Adiletta</h3>
-    <p class="tm-meta">Bassem Hassan's lab, Paris Brain Institute</p>
+    <p class="tm-meta">Postdoc · Bassem Hassan's lab, Paris Brain Institute</p>
     <p>Challenging the idea that our “personalities” are written in the stars, or in our brains.</p>
     <p>I am currently a Drosophila-enthusiast in Bassem Hassan’s group in Paris, but formerly an avian expert with my PhD on chicks’ social behaviours (Rovereto, Italy). I (am trying to) study why some visual inputs seem intrinsically salient, combining behavioural, molecular and connectome studies.</p>
     <p>I thrive when surrounded by people and their ideas, and I deeply resonate with the Open Lab vision of sharing science, aims and discussion. Thanks to the two sailors (Matilde and Ania) who brought me in.</p>
