@@ -40,3 +40,5 @@ Those meetings showed us how much people want this kind of space in Paris, so we
 We want to create a place where scientists can slow down and think together. We take the basic ideas of neuroscience seriously enough to question them. We help people learn the methods and tools they need, and we connect researchers in Paris with the wider Open Labs community.
 
 See what we are working on in [projects]({{ '/projects/' | relative_url }}), and meet [the troublemakers]({{ '/troublemakers/' | relative_url }}) behind it.
+
+Want to take part or propose an event? [Write to us](mailto:anna.chrzanowska@icm-institute.org).
